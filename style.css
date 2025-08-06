@@ -1,0 +1,204 @@
+
+@import url('https://fonts.googleapis.com/css?family=Lato&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: #21292f;
+  color: #05243f;
+  overflow-x: hidden;
+  margin: 0;
+}
+
+.container {
+  background-color: #d7d6d1;
+  transform-origin: top left;
+  transition: transform 0.5s linear;
+  width: 100vw;
+  min-height: 100vh;
+  padding: 50px;
+}
+
+.container.show-nav {
+  transform: rotate(-20deg);
+}
+
+.circle-container {
+  position: fixed;
+  top: -120px;
+  left: -120px;
+}
+
+.circle {
+  background-color: #b65e1a;
+  height: 220px;
+  width: 220px;
+  border-radius: 50%;
+  position: relative;
+  transition: transform 0.5s linear;
+}
+
+.container.show-nav .circle {
+  transform: rotate(-70deg);
+}
+
+.circle button {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  height: 100px;
+  background: transparent;
+  border: 0;
+  font-size: 26px;
+  color: #fff;
+}
+
+.circle button:focus {
+  outline: none;
+}
+
+.circle button#open {
+  left: 60%;
+}
+
+.circle button#close {
+  top: 60%;
+  transform: rotate(90deg);
+  transform-origin: top left;
+}
+
+.container.show-nav nav ul li {
+  transform: translateX(0);
+  transition-delay: 0.3s;
+}
+
+nav {
+  position: fixed;
+  bottom: 40px;
+  left: 0px;
+  z-index: -1;
+}
+
+nav ul {
+  list-style-type: none;
+  padding-left: 30px;
+}
+
+nav ul li {
+  text-transform: uppercase;
+  color: #fff;
+  margin: 40px 0;
+  transform: translateX(-5%);
+  transition: transform 0.4s ease-in;
+}
+
+nav ul li i {
+  font-size: 20px;
+  margin-right: 10px;
+}
+
+nav ul li + li {
+  margin-left: 15px;
+  transform: translateX(-10%);
+}
+
+nav ul li + li + li {
+  margin-left: 30px;
+  transform: translateX(-15%);
+}
+
+nav a {
+  color: #fafafa;
+  text-decoration: none;
+  transition: all 0.5s;
+}
+
+nav a:hover {
+  color: #b65e1a;
+  font-weight: bold;
+}
+
+.content img {
+  max-width: 100%;
+}
+
+.content {
+  max-width: 1000px;
+  margin: 50px auto;
+  
+}
+
+.content h1 {
+  margin: 0;
+}
+
+.content p{
+  color: #05243f;
+  line-height: 1.5;
+}
+
+.to-change-z-index{
+  position: fixed;
+  bottom: 40px;
+  left: 0px;
+  z-index: 1;
+}
+
+.screw-head {
+  transition: transform 0.5s ease;
+}
+
+.screw-head:hover {
+  transform: rotate(360deg);
+}
+
+.screw{
+  /*This is just to rotate it, since our icon is tilted the other way.*/
+  transform: rotate(-270deg); 
+  transition: transform 0.3s ease;
+}
+.screw:hover{
+  transform: translateX(-15px) scale(0.4) rotate(-90deg); /* Just superb! */
+  transition: transform 0.5s ease;
+}
+
+hr{
+  margin: 100px 0 20px 0;
+  border-color: #b65e1a;
+}
+
+.footer {
+  text-align: center;
+  bottom: 30px; 
+  color: #b65e1a;
+  margin: 0;
+  font-size: 14px;
+}
+
+.developer-profile {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.profile-image img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #b65e1a;
+}
+
+.profile-details {
+  max-width: 400px;
+}
+
+.profile-details h2 {
+  margin-bottom: 10px;
+  color: #b65e1a;
+}
+
